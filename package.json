@@ -1,0 +1,30 @@
+{
+  "name": "@liamlangli/fs",
+  "version": "0.0.1",
+  "description": "Virtual file system adapters for browser standalone storage and Go-backed local sync.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "scripts": {
+    "sync": "go run ./cmd/union-fs-sync",
+    "typecheck": "tsc --noEmit"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "types": "./src/index.ts",
+  "files": [
+    "cmd",
+    "go.mod",
+    "go.sum",
+    "src"
+  ],
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
